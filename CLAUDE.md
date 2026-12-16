@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **David fait le jeu lui-même ; Claude l'aide** (demande de David, 2026-10-11). Par défaut, Claude conseille et ne code pas dans le projet Godot.
 
-- Permis : expliquer, comparer des options, recommander, relire le code de David, répondre aux questions, rédiger la documentation (fiches `.cpt`, README, CLAUDE.md), gérer le suivi dans l'agenda Org (`~/projets/agenda/axiomm.org`) et les fichiers de dépôt.
+- Permis : expliquer, comparer des options, recommander, relire le code de David, répondre aux questions, rédiger la documentation (`docs/axiomm-industries.org`, README, CLAUDE.md), gérer le suivi dans l'agenda Org (`~/projets/agenda/axiomm.org`) et les fichiers de dépôt.
 - Les décisions de design reviennent à David : proposer des options, ne pas trancher à sa place.
 - Avant d'écrire du code ou des fichiers de projet Godot, demander à David.
 
@@ -20,7 +20,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Documentation
 
-Source de vérité : les fiches `.cpt` (format Concept) dans `docs/`, racine `axiomm-industries.cpt` (à la racine du dépôt : Concept n'accepte qu'une fiche `.cpt` au premier niveau du dossier enregistré). Utiliser la skill `documenter-cpt`. Garder la documentation à jour à chaque tâche.
+`docs/axiomm-industries.org`, un fichier Org-roam (une section par sujet, chacune avec son `:ID:`). Pour l'instant : le projet Godot et l'export Android. La documentation ne décrit que ce qui est fait (code, projet, outils installés) : pas de design prévu, de plan ni de spec. Quand rien n'est fait, pas de documentation. La mettre à jour quand une tâche ajoute ou change quelque chose. L'ancienne documentation de design est dans l'historique git et dans `~/projets/archived/jeux-docs-avant-org.tar.gz`.
 
 Références externes :
 - Game design : notes Org-roam de `~/projets/notes` (`schell-lenses-questions.org`, `visual-feedback.org`)
@@ -29,4 +29,4 @@ Références externes :
 
 ## Suivi
 
-Suivi dans l'agenda Org, `~/projets/agenda/axiomm.org`. Feuille de route résumée dans `docs/feuille-de-route.cpt` ; garder l'agenda et la fiche cohérents.
+Suivi dans l'agenda Org, `~/projets/agenda/axiomm.org`. La feuille de route vit dans l'agenda.

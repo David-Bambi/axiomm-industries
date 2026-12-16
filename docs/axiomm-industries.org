@@ -1,0 +1,55 @@
+:PROPERTIES:
+:ID:       928500f6-924d-4b69-a0ed-df08e56a85ed
+:END:
+#+title: Axiomm Industries
+#+filetags: :jeu:axiomm:
+
+Jeu de gestion pour Android, en Godot.  Seul le projet Godot est en
+place : une scène vide, sans code de jeu.  Cette documentation décrit ce
+qui est installé.
+
+* Projet Godot
+:PROPERTIES:
+:ID:       daf649c4-4183-405d-a65a-acd6f142333a
+:END:
+| Élément               | Choix                                                                                                                                                                        |
+|-----------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Moteur                | Godot 4.5, GDScript                                                                                                                                                          |
+| Plateforme            | Android, *portrait*                                                                                                                                                          |
+| Rendu                 | *Compatibility* (=gl_compatibility=, OpenGL ES 3) : le plus d'appareils, suffisant en 2D vectorielle                                                                         |
+| Images par seconde    | *30* (=application/run/max_fps=) : jeu calme, batterie ménagée                                                                                                               |
+| Appareil de référence | *Pixel 7* (le téléphone de David, Android 16)                                                                                                                                |
+| Dossier du projet     | =axiomm_industries/= (sous-dossier du dépôt)                                                                                                                                 |
+| Langues               | Français et anglais : traductions de Godot en *CSV* (=traductions/textes.csv=, colonnes =keys,fr,en=)                                                                        |
+| Tests et style        | *GUT 9.5.0* (=addons/gut/=, la version pour Godot 4.5 ; 9.6 demande Godot 4.6), *gdformat* et *gdlint* 4.5 (=gdtoolkit=, par pipx) ; exclure =addons/= de gdformat et gdlint |
+
+* Export Android
+:PROPERTIES:
+:ID:       8ee2219a-145b-40e3-be84-7e7c42e51439
+:END:
+Installé et testé le 2026-10-13 (=t-ql5=) : un projet vide s'affiche sur
+le Pixel 7 en débogage en un clic.
+
+| Élément               | Réglage                                                                                                                                                                |
+|-----------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| JDK                   | *OpenJDK 17*, =/usr/lib/jvm/java-17-openjdk-amd64= (=JAVA_HOME= dans =~/.bashrc=)                                                                                      |
+| SDK Android           | =~/Android/Sdk=, installé avec les /command-line tools/ (sans Android Studio)                                                                                          |
+| Paquets du SDK        | =platform-tools=, =build-tools;35.0.0=, =platforms;android-35=, =cmdline-tools;latest=, =cmake;3.10.2.4988404=, =ndk;28.1.13356709= (versions demandées par Godot 4.5) |
+| Réglages de l'éditeur | =export/android/java_sdk_path=, =export/android/android_sdk_path=                                                                                                      |
+| Modèles d'export      | 4.5.stable                                                                                                                                                             |
+| Clé de débogage       | Créée par Godot (=~/.local/share/godot/keystores/debug.keystore=)                                                                                                      |
+| Téléphone             | Options pour les développeurs, débogage USB, mode USB « Transfert de fichiers »                                                                                        |
+
+Pour installer d'autres paquets :
+=sdkmanager --sdk_root=$HOME/Android/Sdk "<paquet>"= (outil dans
+=~/Android/Sdk/cmdline-tools/latest/bin/=).
+
+Dans le projet (=t-44z=, 2026-10-13) : *modèle de compilation Android*
+installé (=android/=, hors Git), =gradle_build/use_gradle_build= coché,
+format *APK* pour tester (passer en *AAB* pour Google Play), paquet
+*=com.davidboivin.axiomm=* (définitif une fois publié). Testé sur le
+Pixel 7 : l'application s'ouvre en portrait.
+
+Procédure générale : la note
+[[id:dae5d0a1-6149-499e-816a-0d4b5d9c92f8][Export Android]] de
+=~/projets/notes/godot-editor.org=.
