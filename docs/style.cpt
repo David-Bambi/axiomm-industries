@@ -7,11 +7,11 @@ related:
   - joueur.cpt
   - economie.cpt
   - technique.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/beauty.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/virtual-interface.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/atmosphere.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/juiciness.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/retour-visuel/couleur.cpt
+  - id:08bc8fac-bb91-45fa-ad8e-6ddd7a170e53  # #71 Beauty
+  - id:59734da6-fa9f-42cc-b524-e1e228d85e8f  # #61 Virtual Interface
+  - id:95d2f36a-ba2b-48fa-a255-5081a9314389  # #94 Atmosphere
+  - id:87eb50d7-878b-404b-8ccb-cad980a674b4  # #64 Juiciness
+  - id:23ae60ac-2670-4c9b-ac23-bf136e2ba8db  # Jouer sur la couleur
 ---
 Décisions prises en 0.2.0 (2026-10-11). Chaque
 section cite la lentille de Schell qui l'a guidée.
@@ -53,7 +53,7 @@ joueur doit voir où ça bloque __sans ouvrir de menu__.
 - __Icônes sur les planètes__ : manque ou surplus.
 
 Les couleurs ne suffisent pas seules : chaque état a aussi une forme
-(voir [Jouer sur la couleur](/home/david/projets/6_documentation/documents_cpt/game_design/retour-visuel/couleur.cpt)).
+(voir [Jouer sur la couleur](id:23ae60ac-2670-4c9b-ac23-bf136e2ba8db)).
 
 ## Interface
 - __Tout sur la carte__ : le moins de menus possible. On agit sur la

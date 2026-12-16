@@ -7,9 +7,9 @@ related:
   - pitch.cpt
   - joueur.cpt
   - references.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/goals.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/visible-progress.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/time.cpt
+  - id:4ddef0b8-1f40-4704-8ed2-f0e7dea7330a  # #32 Goals
+  - id:b14398f2-2153-4e0b-b8ab-00d249df5600  # #55 Visible Progress
+  - id:804c94b6-1bca-4257-a625-ee13518b54bc  # #27 Time
 ---
 Décisions prises en 0.2.0 (2026-10-11). Chaque
 section cite la lentille de Schell qui l'a guidée.

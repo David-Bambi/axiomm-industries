@@ -23,8 +23,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 Source de vérité : les fiches `.cpt` (format Concept) dans `docs/`, racine `axiomm-industries.cpt` (à la racine du dépôt : Concept n'accepte qu'une fiche `.cpt` au premier niveau du dossier enregistré). Utiliser la skill `documenter-cpt`. Garder la documentation à jour à chaque tâche.
 
 Références externes :
-- Game design : `/home/david/projets/6_documentation/documents_cpt/game_design`
-- Godot : `/home/david/projets/6_documentation/documents_cpt/godot`
+- Game design : notes Org-roam de `~/projets/notes` (`schell-lenses-questions.org`, `visual-feedback.org`)
+- Godot : notes Org-roam de `~/projets/notes` (`godot-*.org`, `gdscript.org`)
 - Modules Godot réutilisables : `/home/david/projets/godot_module`
 
 ## Suivi

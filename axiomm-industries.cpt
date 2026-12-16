@@ -13,8 +13,6 @@ links: [docs/pitch.cpt,
         docs/publication.cpt,
         docs/feuille-de-route.cpt]
 related:
-  - /home/david/projets/6_documentation/documents_cpt/game_design/game_design.cpt
-  - /home/david/projets/6_documentation/documents_cpt/godot/godot.cpt
   - /home/david/projets/godot_module/godot-module.org
 ---
 Le joueur dirige __Axiomm__, une IA industrielle qui exploite une galaxie :

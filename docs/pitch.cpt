@@ -6,9 +6,9 @@ links: []
 related:
   - references.cpt
   - feuille-de-route.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/essential-experience.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/problem-statement.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/eight-filters.cpt
+  - id:f1c9e1ac-742d-4e1a-a4d3-30287c5cf524  # #2 Essential Experience
+  - id:7a61bc91-36ad-47fc-a7de-eca41a7717d8  # #14 the Problem Statement
+  - id:0c14f22f-f354-4449-b328-c961d58a87bb  # #15 the Eight Filters
 ---
 Décisions prises en 0.2.0 (2026-10-11). Chaque
 section cite la lentille de Schell qui l'a guidée.

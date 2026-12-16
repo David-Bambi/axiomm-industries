@@ -7,10 +7,10 @@ related:
   - pitch.cpt
   - boucle-de-jeu.cpt
   - references.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/economy.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/meaningful-choices.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/balance.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/triangularity.cpt
+  - id:fa5b72ec-70d4-4509-accd-f28a4edf2859  # #52 Economy
+  - id:bba245d5-54ed-4bdc-94f1-a641557a9a47  # #39 Meaningful Choices
+  - id:31567a53-b350-4298-befc-7d2a8fad40b9  # #53 Balance
+  - id:7077f191-61c8-44f7-8f08-3234e8410018  # #40 Triangularity
 ---
 Décisions prises en 0.2.0 (2026-10-11). Chaque
 section cite la lentille de Schell qui l'a guidée.

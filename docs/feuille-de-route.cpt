@@ -5,7 +5,7 @@ icon: lucide:map
 links: []
 related:
   - pitch.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/elemental-tetrad.cpt
+  - id:3e560b99-82c0-4ef0-ac80-8e6432af6120  # #9 the Elemental Tetrad
 ---
 Le suivi détaillé vit dans l'agenda Org, `~/projets/agenda/axiomm.org`.
 Seule la version suivante y est détaillée : on évite de planifier trop

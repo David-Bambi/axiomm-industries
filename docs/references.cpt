@@ -5,10 +5,10 @@ icon: lucide:gamepad-2
 links: []
 related:
   - pitch.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/economy.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/meaningful-choices.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/visible-progress.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/simplicity-complexity.cpt
+  - id:fa5b72ec-70d4-4509-accd-f28a4edf2859  # #52 Economy
+  - id:bba245d5-54ed-4bdc-94f1-a641557a9a47  # #39 Meaningful Choices
+  - id:b14398f2-2153-4e0b-b8ab-00d249df5600  # #55 Visible Progress
+  - id:ce8165d9-05c7-4295-8dfd-bf10a8da83f5  # #48 Simplicity/Complexity
 ---
 « Idle Planet » désigne __Idle Planet Miner__ (Tech Tree Games),
 confirmé par David le 2026-10-11.

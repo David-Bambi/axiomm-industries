@@ -7,8 +7,8 @@ related:
   - style.cpt
   - economie.cpt
   - publication.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/technology.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/risk-mitigation.cpt
+  - id:3a3ac0d2-5ef2-4367-9a8c-fa937ae73c6f  # #104 Technology
+  - id:ffbdefd0-09fc-4d84-9ecb-cd50f0505026  # #16 Risk Mitigation
   - /home/david/projets/godot_module/godot-module.org
   - /home/david/projets/godot_module/HexGrid/docs/hexgrid.org
 ---
@@ -90,8 +90,8 @@ coché, format __APK__ pour tester (passer en __AAB__ pour Google Play),
 paquet __`com.davidboivin.axiomm`__ (définitif une fois publié). Testé
 sur le Pixel 7 : l'application s'ouvre en portrait.
 
-Procédure générale : fiche Godot `editeur/android/android.cpt` dans
-`/home/david/projets/6_documentation/documents_cpt/godot`.
+Procédure générale : la note [Export Android](id:dae5d0a1-6149-499e-816a-0d4b5d9c92f8) de
+`~/projets/notes/godot-editor.org`.
 
 ## Modules réutilisables
 | Module | Usage |

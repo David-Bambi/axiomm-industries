@@ -6,7 +6,7 @@ links: []
 related:
   - technique.cpt
   - feuille-de-route.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/profit.cpt
+  - id:cfd416d4-5fce-4573-8bf8-074b260a20f3  # #109 Profit
 ---
 Décisions prises en 0.2.0 (2026-10-11). Chaque
 section cite la lentille de Schell qui l'a guidée.

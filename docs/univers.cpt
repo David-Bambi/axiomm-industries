@@ -7,8 +7,8 @@ related:
   - pitch.cpt
   - boucle-de-jeu.cpt
   - style.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/world.cpt
-  - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/story.cpt
+  - id:b0372f58-f500-4244-bf32-e551fc5a1ff1  # #84 the World
+  - id:1fcbd877-568f-42af-92e2-81229b654c12  # #78 Story
 ---
 Décisions prises en 0.2.0 (2026-10-11). Chaque
 section cite la lentille de Schell qui l'a guidée.
