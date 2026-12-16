@@ -6,16 +6,15 @@ links: []
 related:
   - pitch.cpt
   - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/elemental-tetrad.cpt
-  - /home/david/projets/5_développement/godot_module/definition-of-done/definition-of-done.cpt
 ---
-Le suivi détaillé vit dans **Nexus**, projet `axiomm`. Seule la
-version suivante est créée dans Nexus : Nexus ne permet pas de
-renuméroter, on évite donc de planifier trop loin. Les versions plus
+Le suivi détaillé vit dans l'agenda Org, `~/projets/agenda/axiomm.org`.
+Seule la version suivante y est détaillée : on évite de planifier trop
+loin. Les versions plus
 lointaines sont une __prévision__, revue à la fin de chaque version.
 
 | Version | Titre | Ce qu'on a à la fin |
 |---|---|---|
-| 0.1.0 | Préparation | Dépôt Git, documentation, Nexus, registre Concept |
+| 0.1.0 | Préparation | Dépôt Git, documentation, suivi |
 | 0.2.0 | Définir le jeu | Expérience, piliers, boucle, économie, interface, technique et publication tranchés et écrits |
 | 0.3.0 | Le jouet | Une carte, des planètes, des routes et le flux qui circule sur le téléphone |
 

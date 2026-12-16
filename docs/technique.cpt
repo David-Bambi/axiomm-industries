@@ -9,10 +9,10 @@ related:
   - publication.cpt
   - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/technology.cpt
   - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/risk-mitigation.cpt
-  - /home/david/projets/5_développement/godot_module/godot_module.cpt
-  - /home/david/projets/5_développement/godot_module/HexGrid/hexgrid.cpt
+  - /home/david/projets/godot_module/godot-module.org
+  - /home/david/projets/godot_module/HexGrid/docs/hexgrid.org
 ---
-Décisions prises en 0.2.0 (tâche Nexus `t-8nr`, 2026-10-11). Chaque
+Décisions prises en 0.2.0 (2026-10-11). Chaque
 section cite la lentille de Schell qui l'a guidée.
 
 ## Projet

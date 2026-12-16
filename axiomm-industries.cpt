@@ -15,7 +15,7 @@ links: [docs/pitch.cpt,
 related:
   - /home/david/projets/6_documentation/documents_cpt/game_design/game_design.cpt
   - /home/david/projets/6_documentation/documents_cpt/godot/godot.cpt
-  - /home/david/projets/5_développement/godot_module/godot_module.cpt
+  - /home/david/projets/godot_module/godot-module.org
 ---
 Le joueur dirige __Axiomm__, une IA industrielle qui exploite une galaxie :
 extraire, transformer, transporter et vendre. La vue s'inspire
@@ -59,6 +59,6 @@ David fait le jeu lui-même ; Claude conseille, documente et tient le
 suivi.
 
 ## Suivi
-Projet `axiomm` dans **Nexus** : 0.1.0 (préparation) et 0.2.0 (définir
+Dans l'agenda Org, `~/projets/agenda/axiomm.org` : 0.1.0 (préparation) et 0.2.0 (définir
 le jeu) terminées ; 0.3.0 (le jouet) planifiée. La suite est une
 prévision dans la **Feuille de route**.

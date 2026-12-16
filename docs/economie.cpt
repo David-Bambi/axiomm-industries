@@ -12,7 +12,7 @@ related:
   - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/balance.cpt
   - /home/david/projets/6_documentation/documents_cpt/game_design/lentilles/triangularity.cpt
 ---
-Décisions prises en 0.2.0 (tâche Nexus `t-h9e`, 2026-10-11). Chaque
+Décisions prises en 0.2.0 (2026-10-11). Chaque
 section cite la lentille de Schell qui l'a guidée.
 
 __Règle de base__ (voir [Pitch et intentions](pitch.cpt)) : pas de
